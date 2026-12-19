@@ -1,0 +1,255 @@
+{
+  "status": "provisional_labels_for_synthetic_seed_only_review_before_evaluation",
+  "records": [
+    {
+      "example_id": "SYN001",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN002",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN003",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN004",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN005",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN006",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN007",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN008",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN009",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN010",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN011",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN012",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN013",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN014",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN015",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN016",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN017",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN018",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN019",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN020",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN021",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN022",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN023",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN024",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN025",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN026",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN027",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN028",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN029",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN030",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN031",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN032",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN033",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN034",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN035",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN036",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN037",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN038",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN039",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN040",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN041",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN042",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN043",
+      "expected_intent": "CONFIRMED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN044",
+      "expected_intent": "CANCELLED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN045",
+      "expected_intent": "UNCERTAIN",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN046",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN047",
+      "expected_intent": "CONTEXT_REQUIRED",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN048",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN049",
+      "expected_intent": "ORDER_EDIT",
+      "review_status": "needs_human_review"
+    },
+    {
+      "example_id": "SYN050",
+      "expected_intent": "CONDITIONAL",
+      "review_status": "needs_human_review"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "instructions": "Use only after Saurabh has explicitly approved the specific data use. Remove names, phone numbers, full addresses, exact order IDs and other identifiers before entry.",
+  "records": [
+    {
+      "example_id": "REAL001",
+      "source_type": "real_anonymised",
+      "source_reference": "Seller01-consented-example-001",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "[Anonymised conversation context]",
+      "customer_message": "[Anonymised customer message]",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Real seller-provided example; anonymisation and permitted use verified."
+    }
+  ]
+}

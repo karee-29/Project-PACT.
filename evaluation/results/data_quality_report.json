@@ -1,0 +1,33 @@
+{
+  "dataset_name": "PACT COD Intent Dataset",
+  "input_records": 50,
+  "accepted_records": 50,
+  "rejected_records": 0,
+  "duplicate_content_count": 0,
+  "duplicate_ids": [],
+  "duplicate_content": [],
+  "issue_counts": {},
+  "language_counts": {
+    "en": 6,
+    "hi": 6,
+    "ta": 6,
+    "te": 6,
+    "kn": 6,
+    "ml": 6,
+    "bn": 6,
+    "mr": 6,
+    "hi-Latn-en": 1,
+    "ta-Latn-en": 1
+  },
+  "source_counts": {
+    "synthetic": 50
+  },
+  "schema_validation": "jsonschema Draft 2020-12",
+  "normalisation": "NFC; remove zero-width/control chars; collapse whitespace; preserve raw fields",
+  "limitations": [
+    "Language metadata validation checks declared code/name only; it does not detect language automatically.",
+    "A structurally valid record may still have an incorrect intent label or translation.",
+    "Synthetic examples are not evidence of merchant performance.",
+    "Duplicate detection is exact after conservative normalisation and is not semantic duplicate detection."
+  ]
+}

@@ -1,0 +1,1510 @@
+{
+  "dataset_name": "PACT COD Intent Dataset",
+  "version": "0.1",
+  "generated_at_utc": "2026-12-19T20:27:43.412038+00:00",
+  "input_file": "evaluation\\raw\\orders_raw.json",
+  "record_count": 50,
+  "normalisation_policy": "Unicode NFC; remove zero-width and control characters; collapse whitespace; preserve original raw fields.",
+  "records": [
+    {
+      "example_id": "SYN001",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall I dispatch your COD order?",
+      "customer_message": "Yes, please send it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Shall I dispatch your COD order?",
+        "customer_message": "Yes, please send it."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 20,
+        "message_sha256": "0c6f9d9fa8aa214987a86719d2196fe8938ea78b39c049826a9143ef5a9f8d44"
+      }
+    },
+    {
+      "example_id": "SYN002",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Please confirm your order.",
+      "customer_message": "I don't want it anymore. Cancel it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Please confirm your order.",
+        "customer_message": "I don't want it anymore. Cancel it."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 35,
+        "message_sha256": "8198107e1dd46a3c676f75db691bcdb1e595839c55bc2f123a254cc4412f012a"
+      }
+    },
+    {
+      "example_id": "SYN003",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "Let me check and tell you.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Can we dispatch today?",
+        "customer_message": "Let me check and tell you."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 26,
+        "message_sha256": "c7f107adbcd593d332bd30b4237350a5c1c6e09646994bc55e4cf80accb66170"
+      }
+    },
+    {
+      "example_id": "SYN004",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Is your address correct?",
+      "customer_message": "Change the flat number from 204 to 304.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Is your address correct?",
+        "customer_message": "Change the flat number from 204 to 304."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 39,
+        "message_sha256": "657400f069eb61e01743821d624dc83e405db5e05ea73d05c020f988ce0cb838"
+      }
+    },
+    {
+      "example_id": "SYN005",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall I dispatch your order?",
+      "customer_message": "Okay.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Shall I dispatch your order?",
+        "customer_message": "Okay."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 5,
+        "message_sha256": "03b25bed61dad2fc92bb7ca539a0f5abb89e97a767e3ca68789d47009f9fa5c3"
+      }
+    },
+    {
+      "example_id": "SYN006",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "Yes, but deliver only after Monday.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Can we dispatch today?",
+        "customer_message": "Yes, but deliver only after Monday."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 35,
+        "message_sha256": "e7c9bc56b1b59338cd2a33ece951d69e584f8227c31f09a3a3e7a0b6fbb28b30"
+      }
+    },
+    {
+      "example_id": "SYN007",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आपका COD ऑर्डर भेज दें?",
+      "customer_message": "हाँ, भेज दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: क्या आपका COD ऑर्डर भेज दें?",
+        "customer_message": "हाँ, भेज दीजिए।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 15,
+        "message_sha256": "41437b9118ef75cc4996b6fdbbae6c55454a3edad7eceb9edcd153a117c82ed0"
+      }
+    },
+    {
+      "example_id": "SYN008",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर कन्फर्म करें।",
+      "customer_message": "मुझे यह ऑर्डर रद्द करना है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: ऑर्डर कन्फर्म करें।",
+        "customer_message": "मुझे यह ऑर्डर रद्द करना है।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 27,
+        "message_sha256": "e425120eb713f92a2acfc5108ff477dd08b9690833185507d741df3c75d0a693"
+      }
+    },
+    {
+      "example_id": "SYN009",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आज भेज दें?",
+      "customer_message": "कल बताऊँगा।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: क्या आज भेज दें?",
+        "customer_message": "कल बताऊँगा।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 11,
+        "message_sha256": "ffa40e4ec512716c79aceb2b25dea30276b7cb0090f84e54a4a501a72add9d82"
+      }
+    },
+    {
+      "example_id": "SYN010",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: पता सही है?",
+      "customer_message": "मकान नंबर 18 की जगह 81 लिखें।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: पता सही है?",
+        "customer_message": "मकान नंबर 18 की जगह 81 लिखें।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 29,
+        "message_sha256": "098e4582c1970a3efcf9a0ac7610c18858c07dcf4edbc7dd4a1a98b45410d517"
+      }
+    },
+    {
+      "example_id": "SYN011",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या ऑर्डर भेज दें?",
+      "customer_message": "ठीक है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: क्या ऑर्डर भेज दें?",
+        "customer_message": "ठीक है।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 7,
+        "message_sha256": "c7cab6584cebe53a73136849bbe7cbccc6a57abb315afd6aa234af154f9d4c2b"
+      }
+    },
+    {
+      "example_id": "SYN012",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आज डिस्पैच करें?",
+      "customer_message": "हाँ, लेकिन शनिवार को डिलीवरी चाहिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: आज डिस्पैच करें?",
+        "customer_message": "हाँ, लेकिन शनिवार को डिलीवरी चाहिए।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 35,
+        "message_sha256": "b8b008d9b62dc1f93f61b5bd4bb897182b6efedc68532afcdffe605fa9818c74"
+      }
+    },
+    {
+      "example_id": "SYN013",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: உங்கள் COD ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "ஆம், அனுப்புங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "விற்பனையாளர்: உங்கள் COD ஆர்டரை அனுப்பலாமா?",
+        "customer_message": "ஆம், அனுப்புங்கள்."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 18,
+        "message_sha256": "642938fce15ec5cde8ffbda8918a78142d30ed1bb83645b3972c93fc3f5799b5"
+      }
+    },
+    {
+      "example_id": "SYN014",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை உறுதிப்படுத்துங்கள்.",
+      "customer_message": "வேண்டாம், ரத்து செய்யுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "விற்பனையாளர்: ஆர்டரை உறுதிப்படுத்துங்கள்.",
+        "customer_message": "வேண்டாம், ரத்து செய்யுங்கள்."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 28,
+        "message_sha256": "afc41228f5df71b18f50405765686d338902abbc3384d630ae096cc8ae151224"
+      }
+    },
+    {
+      "example_id": "SYN015",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+      "customer_message": "பிறகு சொல்கிறேன்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+        "customer_message": "பிறகு சொல்கிறேன்."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 17,
+        "message_sha256": "1e9eb917e04386620ca1f378d36df9702fc629c0fd82741d2736a0a1dc96a065"
+      }
+    },
+    {
+      "example_id": "SYN016",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: முகவரி சரியா?",
+      "customer_message": "வீட்டு எண் 12 அல்ல, 21.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "விற்பனையாளர்: முகவரி சரியா?",
+        "customer_message": "வீட்டு எண் 12 அல்ல, 21."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 23,
+        "message_sha256": "1183205b22c1ae3a372eda3db49891480b19f5206fb3bc462c5c70a7ca8ddff2"
+      }
+    },
+    {
+      "example_id": "SYN017",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "சரி.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "விற்பனையாளர்: ஆர்டரை அனுப்பலாமா?",
+        "customer_message": "சரி."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 4,
+        "message_sha256": "44fd976a1373e0b7e9381e79ba4b2ba72b7220aaefffc8baaf68dae55c0a3258"
+      }
+    },
+    {
+      "example_id": "SYN018",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+      "customer_message": "ஆம், திங்கள் கிழமைக்குப் பிறகு வழங்குங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+        "customer_message": "ஆம், திங்கள் கிழமைக்குப் பிறகு வழங்குங்கள்."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 43,
+        "message_sha256": "43213762ee4b39f0f08fedfbe4af150fa9f4302e59eeebc6c4a2471ff1038435"
+      }
+    },
+    {
+      "example_id": "SYN019",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: మీ COD ఆర్డర్ పంపించవచ్చా?",
+      "customer_message": "అవును, పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "విక్రేత: మీ COD ఆర్డర్ పంపించవచ్చా?",
+        "customer_message": "అవును, పంపండి."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 14,
+        "message_sha256": "1141adfc291e1a1d1c3a0a4757eefac19fc05760e57e17556a41dc1033aecae5"
+      }
+    },
+    {
+      "example_id": "SYN020",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "వద్దు, రద్దు చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "విక్రేత: ఆర్డర్ను నిర్ధారించండి.",
+        "customer_message": "వద్దు, రద్దు చేయండి."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 20,
+        "message_sha256": "21c66b8f4e5c3e26975a3816e0112ba7e0614e2d093b15609b5eb92ddb0900af"
+      }
+    },
+    {
+      "example_id": "SYN021",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపాలా?",
+      "customer_message": "తర్వాత చెబుతాను.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "విక్రేత: ఈరోజు పంపాలా?",
+        "customer_message": "తర్వాత చెబుతాను."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 16,
+        "message_sha256": "567d84d7e94121586e47f370b6353e11ddc8da78d180a0fb1223b578fddd77aa"
+      }
+    },
+    {
+      "example_id": "SYN022",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: చిరునామా సరైనదా?",
+      "customer_message": "ఫ్లాట్ నంబర్ 204 బదులు 304 పెట్టండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "విక్రేత: చిరునామా సరైనదా?",
+        "customer_message": "ఫ్లాట్ నంబర్ 204 బదులు 304 పెట్టండి."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 36,
+        "message_sha256": "bc69cab7aa482f8c61100cc477006e172da45edc5000cca14f4e4a41f812486c"
+      }
+    },
+    {
+      "example_id": "SYN023",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్ పంపించాలా?",
+      "customer_message": "సరే.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "విక్రేత: ఆర్డర్ పంపించాలా?",
+        "customer_message": "సరే."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 4,
+        "message_sha256": "12c9dbead8f49b989a835fb7a33d9aab00635d6ab3d08c9d3bfeba77541e4a12"
+      }
+    },
+    {
+      "example_id": "SYN024",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపించాలా?",
+      "customer_message": "అవును, ఆదివారం తర్వాత డెలివరీ చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "విక్రేత: ఈరోజు పంపించాలా?",
+        "customer_message": "అవును, ఆదివారం తర్వాత డెలివరీ చేయండి."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 37,
+        "message_sha256": "98bcf017a89167dd425a65e9172a7818accd34ede54c66c89bb53b7e8d9314e1"
+      }
+    },
+    {
+      "example_id": "SYN025",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಕಳುಹಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+        "customer_message": "ಹೌದು, ಕಳುಹಿಸಿ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 14,
+        "message_sha256": "162465b349ae02f33803ae5133dd10ff6cc56cbe775cb0a1a744984223616bb9"
+      }
+    },
+    {
+      "example_id": "SYN026",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ದೃಢೀಕರಿಸಿ.",
+      "customer_message": "ಬೇಡ, ರದ್ದುಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ದೃಢೀಕರಿಸಿ.",
+        "customer_message": "ಬೇಡ, ರದ್ದುಮಾಡಿ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 15,
+        "message_sha256": "703438f656348a0b9c009fac00a417d1c31f5d40de4662063ec2a77f88ae0c84"
+      }
+    },
+    {
+      "example_id": "SYN027",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ನಂತರ ತಿಳಿಸುತ್ತೇನೆ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+        "customer_message": "ನಂತರ ತಿಳಿಸುತ್ತೇನೆ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 18,
+        "message_sha256": "27d265e5acb7d64ae8a79420c6354f91729179775bbeada55072e9f046a98ffe"
+      }
+    },
+    {
+      "example_id": "SYN028",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ವಿಳಾಸ ಸರಿಯೇ?",
+      "customer_message": "ಮನೆ ಸಂಖ್ಯೆ 18 ಬದಲು 81 ಹಾಕಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "ಮಾರಾಟಗಾರ: ವಿಳಾಸ ಸರಿಯೇ?",
+        "customer_message": "ಮನೆ ಸಂಖ್ಯೆ 18 ಬದಲು 81 ಹಾಕಿ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 27,
+        "message_sha256": "42d38e1f55d6134b7395c386783b254c4a1a3e985e4a098c517c0d9c1cf42a07"
+      }
+    },
+    {
+      "example_id": "SYN029",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಸರಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+        "customer_message": "ಸರಿ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 4,
+        "message_sha256": "7eb43b3d8b71187d16251160e8e1d2591c001284d4043ee46daf55ecb0e58316"
+      }
+    },
+    {
+      "example_id": "SYN030",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಶುಕ್ರವಾರದ ನಂತರ ತಲುಪಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+        "customer_message": "ಹೌದು, ಶುಕ್ರವಾರದ ನಂತರ ತಲುಪಿಸಿ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 29,
+        "message_sha256": "e18e40254d4f24459e9848c7f9b1921b8a2e18a16f8d18126c9acf11fc7ef232"
+      }
+    },
+    {
+      "example_id": "SYN031",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ COD ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "അതെ, അയക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ COD ഓർഡർ അയക്കട്ടേ?",
+        "customer_message": "അതെ, അയക്കൂ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 12,
+        "message_sha256": "affe2c07c1ce546f387fac45225bcc120500cf753da18fe61923b907a5857fa7"
+      }
+    },
+    {
+      "example_id": "SYN032",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+      "customer_message": "വേണ്ട, റദ്ദാക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+        "customer_message": "വേണ്ട, റദ്ദാക്കൂ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 17,
+        "message_sha256": "5b08e9856129e5fdebe66f23ec282cd727cdff6b3e16cedd5221946497a00a94"
+      }
+    },
+    {
+      "example_id": "SYN033",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+      "customer_message": "പിന്നീട് പറയാം.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+        "customer_message": "പിന്നീട് പറയാം."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 15,
+        "message_sha256": "85fd58302c5d98b967f2a5462db14845fca882214ea732d8a3cbfee30b6d26fb"
+      }
+    },
+    {
+      "example_id": "SYN034",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: വിലാസം ശരിയാണോ?",
+      "customer_message": "ഫ്ലാറ്റ് നമ്പർ 204 മാറ്റി 304 ആക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "വിൽപ്പനക്കാരൻ: വിലാസം ശരിയാണോ?",
+        "customer_message": "ഫ്ലാറ്റ് നമ്പർ 204 മാറ്റി 304 ആക്കൂ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 36,
+        "message_sha256": "6ff3a107df5da038e0a1b4839630e0730810341074bc42a442f2f11a6ed1c03b"
+      }
+    },
+    {
+      "example_id": "SYN035",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "ശരി.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ അയക്കട്ടേ?",
+        "customer_message": "ശരി."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 4,
+        "message_sha256": "e16a2734ffaae8dca189d5ffdcef80867dd06a757293908e50ab60800b65a259"
+      }
+    },
+    {
+      "example_id": "SYN036",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+      "customer_message": "അതെ, തിങ്കളാഴ്ചയ്ക്ക് ശേഷം എത്തിക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+        "customer_message": "അതെ, തിങ്കളാഴ്ചയ്ക്ക് ശേഷം എത്തിക്കൂ."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 37,
+        "message_sha256": "447f7e5cf09e81d6a8b6c2be6979c62b689a05cf82ecf85f90a13fb2e89b838c"
+      }
+    },
+    {
+      "example_id": "SYN037",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনার COD অর্ডারটি পাঠাব?",
+      "customer_message": "হ্যাঁ, পাঠান।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "বিক্রেতা: আপনার COD অর্ডারটি পাঠাব?",
+        "customer_message": "হ্যাঁ, পাঠান।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 13,
+        "message_sha256": "b69582f82bc6b72bec6a8c4a27c6bf09ff0d34ea451bb613244607ff6c70c050"
+      }
+    },
+    {
+      "example_id": "SYN038",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডার নিশ্চিত করুন।",
+      "customer_message": "না, বাতিল করুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "বিক্রেতা: অর্ডার নিশ্চিত করুন।",
+        "customer_message": "না, বাতিল করুন।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 15,
+        "message_sha256": "461bf05da4747119f6213f8d16c56416fcde75b9902337ccfda4785eb7277bf6"
+      }
+    },
+    {
+      "example_id": "SYN039",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "পরে জানাব।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+        "customer_message": "পরে জানাব।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 10,
+        "message_sha256": "e692079b0bd836ec3c8a59f6dfd97b6d93edf747f1bc8b86896770752103127c"
+      }
+    },
+    {
+      "example_id": "SYN040",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: ঠিকানা সঠিক?",
+      "customer_message": "ফ্ল্যাট নম্বর ২০৪-এর বদলে ৩০৪ লিখুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "বিক্রেতা: ঠিকানা সঠিক?",
+        "customer_message": "ফ্ল্যাট নম্বর ২০৪-এর বদলে ৩০৪ লিখুন।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 36,
+        "message_sha256": "81cf18eda12511a9592fa0d913ab7944c0f439b232710929ae1e2dd6a8d53c50"
+      }
+    },
+    {
+      "example_id": "SYN041",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডার পাঠাব?",
+      "customer_message": "ঠিক আছে।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "বিক্রেতা: অর্ডার পাঠাব?",
+        "customer_message": "ঠিক আছে।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 8,
+        "message_sha256": "07a5f05d627fc0a81f62c224659f6244b42a03dadaba716c8482bcc918e9252a"
+      }
+    },
+    {
+      "example_id": "SYN042",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "হ্যাঁ, শনিবারের পরে পৌঁছে দেবেন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+        "customer_message": "হ্যাঁ, শনিবারের পরে পৌঁছে দেবেন।"
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 32,
+        "message_sha256": "72dce8aa589fc5ca3b3fb335212e028baef5544b7883f2b32f81c6b563ff189a"
+      }
+    },
+    {
+      "example_id": "SYN043",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुमची COD ऑर्डर पाठवू का?",
+      "customer_message": "हो, पाठवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: तुमची COD ऑर्डर पाठवू का?",
+        "customer_message": "हो, पाठवा."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 10,
+        "message_sha256": "dfa744a2b1956390e1efd19a6e14d7d116bd9f5bd8c5df4f9070e1d9311432aa"
+      }
+    },
+    {
+      "example_id": "SYN044",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर निश्चित करा.",
+      "customer_message": "नको, रद्द करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: ऑर्डर निश्चित करा.",
+        "customer_message": "नको, रद्द करा."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 14,
+        "message_sha256": "bad7f7ee75fe61fd008d6f620871926124394e7ef76c8c97fb408cde424083a3"
+      }
+    },
+    {
+      "example_id": "SYN045",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पाठवू का?",
+      "customer_message": "नंतर सांगतो.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: आज पाठवू का?",
+        "customer_message": "नंतर सांगतो."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 12,
+        "message_sha256": "c18417304f0459af18d0c2dbd9186ac79a82270fb8e690bc0f2c5663142ca13a"
+      }
+    },
+    {
+      "example_id": "SYN046",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: पत्ता बरोबर आहे का?",
+      "customer_message": "फ्लॅट नंबर २०४ ऐवजी ३०४ लिहा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: पत्ता बरोबर आहे का?",
+        "customer_message": "फ्लॅट नंबर २०४ ऐवजी ३०४ लिहा."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 29,
+        "message_sha256": "61ae6f8cd06f2bc57737deec1212a6498aa5c8b37fe41f21fc5ce83b3d9d6d46"
+      }
+    },
+    {
+      "example_id": "SYN047",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर पाठवू का?",
+      "customer_message": "ठीक आहे.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: ऑर्डर पाठवू का?",
+        "customer_message": "ठीक आहे."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 8,
+        "message_sha256": "2ca8671980f84d6849b6dac550a3202e26c61d73d2fc5ed22852280ebed490fa"
+      }
+    },
+    {
+      "example_id": "SYN048",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पाठवू का?",
+      "customer_message": "हो, सोमवारनंतर पोहोचवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "विक्रेता: आज पाठवू का?",
+        "customer_message": "हो, सोमवारनंतर पोहोचवा."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 23,
+        "message_sha256": "78b68fbcf488d134b31f12f467edc929bb0b3bc33fa840b3442505eaf1b34898"
+      }
+    },
+    {
+      "example_id": "SYN049",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Order confirm kar du?",
+      "customer_message": "Haan bhai, bhej do but address mein Sector 14 hai, 15 nahi.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Order confirm kar du?",
+        "customer_message": "Haan bhai, bhej do but address mein Sector 14 hai, 15 nahi."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 59,
+        "message_sha256": "459dda509b93db322385699d95126d536132fe67fe4272392995afe1bc1ef6f1"
+      }
+    },
+    {
+      "example_id": "SYN050",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Order dispatch pannalama?",
+      "customer_message": "Seri, but Monday ku apram delivery pannunga.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co.",
+      "normalised": {
+        "conversation_context": "Seller: Order dispatch pannalama?",
+        "customer_message": "Seri, but Monday ku apram delivery pannunga."
+      },
+      "quality": {
+        "schema_valid": true,
+        "language_valid": true,
+        "duplicate": false,
+        "message_characters": 44,
+        "message_sha256": "d6f62ec73c367498b160df96b408ab21136069d57af0f5c35b5755d2cfcb85cf"
+      }
+    }
+  ]
+}
