@@ -1,0 +1,2108 @@
+{
+  "dataset_name": "PACT Ground Truth Annotation Queue",
+  "version": "0.1",
+  "status": "pending_annotation",
+  "important_notice": "All 50 source examples are synthetic seed examples. No annotation is represented as reviewed ground truth.",
+  "records": [
+    {
+      "example_id": "SYN001",
+      "source_type": "synthetic",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall I dispatch your COD order?",
+      "customer_message": "Yes, please send it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN002",
+      "source_type": "synthetic",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Please confirm your order.",
+      "customer_message": "I don't want it anymore. Cancel it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN003",
+      "source_type": "synthetic",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "Let me check and tell you.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN004",
+      "source_type": "synthetic",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Is your address correct?",
+      "customer_message": "Change the flat number from 204 to 304.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN005",
+      "source_type": "synthetic",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall I dispatch your order?",
+      "customer_message": "Okay.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN006",
+      "source_type": "synthetic",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "Yes, but deliver only after Monday.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN007",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आपका COD ऑर्डर भेज दें?",
+      "customer_message": "हाँ, भेज दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN008",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर कन्फर्म करें।",
+      "customer_message": "मुझे यह ऑर्डर रद्द करना है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN009",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आज भेज दें?",
+      "customer_message": "कल बताऊँगा।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN010",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: पता सही है?",
+      "customer_message": "मकान नंबर 18 की जगह 81 लिखें।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN011",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या ऑर्डर भेज दें?",
+      "customer_message": "ठीक है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN012",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आज डिस्पैच करें?",
+      "customer_message": "हाँ, लेकिन शनिवार को डिलीवरी चाहिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN013",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: உங்கள் COD ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "ஆம், அனுப்புங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN014",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை உறுதிப்படுத்துங்கள்.",
+      "customer_message": "வேண்டாம், ரத்து செய்யுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN015",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+      "customer_message": "பிறகு சொல்கிறேன்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN016",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: முகவரி சரியா?",
+      "customer_message": "வீட்டு எண் 12 அல்ல, 21.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN017",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "சரி.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN018",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+      "customer_message": "ஆம், திங்கள் கிழமைக்குப் பிறகு வழங்குங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN019",
+      "source_type": "synthetic",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: మీ COD ఆర్డర్ పంపించవచ్చా?",
+      "customer_message": "అవును, పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN020",
+      "source_type": "synthetic",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "వద్దు, రద్దు చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN021",
+      "source_type": "synthetic",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపాలా?",
+      "customer_message": "తర్వాత చెబుతాను.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN022",
+      "source_type": "synthetic",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: చిరునామా సరైనదా?",
+      "customer_message": "ఫ్లాట్ నంబర్ 204 బదులు 304 పెట్టండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN023",
+      "source_type": "synthetic",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్ పంపించాలా?",
+      "customer_message": "సరే.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN024",
+      "source_type": "synthetic",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపించాలా?",
+      "customer_message": "అవును, ఆదివారం తర్వాత డెలివరీ చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN025",
+      "source_type": "synthetic",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಕಳುಹಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN026",
+      "source_type": "synthetic",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ದೃಢೀಕರಿಸಿ.",
+      "customer_message": "ಬೇಡ, ರದ್ದುಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN027",
+      "source_type": "synthetic",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ನಂತರ ತಿಳಿಸುತ್ತೇನೆ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN028",
+      "source_type": "synthetic",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ವಿಳಾಸ ಸರಿಯೇ?",
+      "customer_message": "ಮನೆ ಸಂಖ್ಯೆ 18 ಬದಲು 81 ಹಾಕಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN029",
+      "source_type": "synthetic",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಸರಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN030",
+      "source_type": "synthetic",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಶುಕ್ರವಾರದ ನಂತರ ತಲುಪಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN031",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ COD ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "അതെ, അയക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN032",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+      "customer_message": "വേണ്ട, റദ്ദാക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN033",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+      "customer_message": "പിന്നീട് പറയാം.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN034",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: വിലാസം ശരിയാണോ?",
+      "customer_message": "ഫ്ലാറ്റ് നമ്പർ 204 മാറ്റി 304 ആക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN035",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "ശരി.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN036",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+      "customer_message": "അതെ, തിങ്കളാഴ്ചയ്ക്ക് ശേഷം എത്തിക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN037",
+      "source_type": "synthetic",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনার COD অর্ডারটি পাঠাব?",
+      "customer_message": "হ্যাঁ, পাঠান।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN038",
+      "source_type": "synthetic",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডার নিশ্চিত করুন।",
+      "customer_message": "না, বাতিল করুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN039",
+      "source_type": "synthetic",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "পরে জানাব।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN040",
+      "source_type": "synthetic",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: ঠিকানা সঠিক?",
+      "customer_message": "ফ্ল্যাট নম্বর ২০৪-এর বদলে ৩০৪ লিখুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN041",
+      "source_type": "synthetic",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডার পাঠাব?",
+      "customer_message": "ঠিক আছে।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN042",
+      "source_type": "synthetic",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "হ্যাঁ, শনিবারের পরে পৌঁছে দেবেন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN043",
+      "source_type": "synthetic",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुमची COD ऑर्डर पाठवू का?",
+      "customer_message": "हो, पाठवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN044",
+      "source_type": "synthetic",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर निश्चित करा.",
+      "customer_message": "नको, रद्द करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN045",
+      "source_type": "synthetic",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पाठवू का?",
+      "customer_message": "नंतर सांगतो.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN046",
+      "source_type": "synthetic",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: पत्ता बरोबर आहे का?",
+      "customer_message": "फ्लॅट नंबर २०४ ऐवजी ३०४ लिहा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN047",
+      "source_type": "synthetic",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर पाठवू का?",
+      "customer_message": "ठीक आहे.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN048",
+      "source_type": "synthetic",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पाठवू का?",
+      "customer_message": "हो, सोमवारनंतर पोहोचवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN049",
+      "source_type": "synthetic",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Order confirm kar du?",
+      "customer_message": "Haan bhai, bhej do but address mein Sector 14 hai, 15 nahi.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    },
+    {
+      "example_id": "SYN050",
+      "source_type": "synthetic",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Order dispatch pannalama?",
+      "customer_message": "Seri, but Monday ku apram delivery pannunga.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "annotation": {
+        "primary_intent": null,
+        "secondary_intents": [],
+        "requested_changes": [],
+        "ambiguity": {
+          "is_ambiguous": null,
+          "reason": null
+        },
+        "missing_information": [],
+        "contradictions": {
+          "present": null,
+          "details": null
+        },
+        "risk_level": null,
+        "dispatch_recommendation": null,
+        "human_review_required": null,
+        "rationale": null
+      },
+      "annotation_metadata": {
+        "status": "pending",
+        "annotator_id": null,
+        "reviewer_id": null,
+        "guideline_version": "1.0",
+        "notes": null
+      }
+    }
+  ]
+}

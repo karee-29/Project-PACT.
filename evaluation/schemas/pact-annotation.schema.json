@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PACT Annotation Record",
+  "type": "object",
+  "required": [
+    "example_id",
+    "source_type",
+    "language",
+    "conversation_context",
+    "customer_message",
+    "order_context",
+    "annotation",
+    "annotation_metadata"
+  ],
+  "properties": {
+    "example_id": {
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "synthetic",
+        "real_anonymised"
+      ]
+    },
+    "language": {
+      "type": "object",
+      "required": [
+        "code",
+        "name"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "conversation_context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "customer_message": {
+      "type": "string",
+      "minLength": 1
+    },
+    "order_context": {
+      "type": "object"
+    },
+    "annotation": {
+      "type": "object",
+      "required": [
+        "primary_intent",
+        "secondary_intents",
+        "requested_changes",
+        "ambiguity",
+        "missing_information",
+        "contradictions",
+        "risk_level",
+        "dispatch_recommendation",
+        "human_review_required",
+        "rationale"
+      ],
+      "properties": {
+        "primary_intent": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "CONFIRMATION",
+            "CANCELLATION",
+            "DEFERRED",
+            "MODIFICATION",
+            "INFORMATIONAL",
+            "UNKNOWN",
+            null
+          ]
+        },
+        "secondary_intents": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "CONFIRMATION",
+              "CANCELLATION",
+              "DEFERRED",
+              "MODIFICATION",
+              "INFORMATIONAL"
+            ]
+          }
+        },
+        "requested_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "field",
+              "old_value",
+              "new_value"
+            ],
+            "properties": {
+              "field": {
+                "enum": [
+                  "address",
+                  "phone",
+                  "item",
+                  "quantity",
+                  "variant",
+                  "delivery_date",
+                  "delivery_instruction",
+                  "other"
+                ]
+              },
+              "old_value": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "new_value": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "ambiguity": {
+          "type": "object",
+          "required": [
+            "is_ambiguous",
+            "reason"
+          ],
+          "properties": {
+            "is_ambiguous": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "missing_information": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "full_address",
+              "postal_code",
+              "phone",
+              "item_variant",
+              "quantity",
+              "delivery_preference",
+              "confirmation",
+              "other"
+            ]
+          }
+        },
+        "contradictions": {
+          "type": "object",
+          "required": [
+            "present",
+            "details"
+          ],
+          "properties": {
+            "present": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "details": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "risk_level": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH",
+            null
+          ]
+        },
+        "dispatch_recommendation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "ELIGIBLE_FOR_HUMAN_APPROVAL",
+            "HOLD_FOR_CLARIFICATION",
+            "CANCEL_ORDER",
+            "UPDATE_THEN_REVIEW",
+            "DO_NOT_DISPATCH",
+            null
+          ]
+        },
+        "human_review_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "rationale": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "annotation_metadata": {
+      "type": "object",
+      "required": [
+        "status",
+        "annotator_id",
+        "reviewer_id",
+        "guideline_version",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "annotated",
+            "reviewed",
+            "adjudicated"
+          ]
+        },
+        "annotator_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewer_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "guideline_version": {
+          "type": "string"
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
