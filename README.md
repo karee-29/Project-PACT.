@@ -1,6 +1,6 @@
 <div align="center">
 
-# PROJECT - PACT
+# Project-PACT
 ### AI-Powered COD Order Intelligence System for Small Indian E-Commerce Merchants
 
 *Turning unstructured, multilingual Cash on Delivery confirmation replies into structured, confidence-scored, human-approved dispatch decisions.*
