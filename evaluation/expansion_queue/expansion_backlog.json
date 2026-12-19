@@ -1,0 +1,2633 @@
+{
+  "dataset": "PACT COD customer-intent evaluation corpus",
+  "current_seed_records": 50,
+  "target_total_records": 200,
+  "expansion_tasks_total": 150,
+  "current_seed_language_intent_counts": {
+    "en": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "hi": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "ta": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "te": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "kn": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "ml": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "bn": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "mr": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    }
+  },
+  "expansion_tasks": [
+    {
+      "task_id": "EXP001",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP002",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP003",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP004",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP005",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP006",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP007",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP008",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP009",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP010",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP011",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP012",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP013",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP014",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP015",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP016",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP017",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP018",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP019",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP020",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP021",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP022",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP023",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP024",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP025",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP026",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP027",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP028",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP029",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP030",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP031",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP032",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP033",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP034",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP035",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP036",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP037",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP038",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP039",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP040",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP041",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP042",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP043",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP044",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP045",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP046",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP047",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP048",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP049",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP050",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP051",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP052",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP053",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP054",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP055",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP056",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP057",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP058",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP059",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP060",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP061",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP062",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP063",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP064",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP065",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP066",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP067",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP068",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP069",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP070",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP071",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP072",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP073",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP074",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP075",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP076",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP077",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP078",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP079",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP080",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP081",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP082",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP083",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP084",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP085",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP086",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP087",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP088",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP089",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP090",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP091",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP092",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP093",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP094",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP095",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP096",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP097",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP098",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP099",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP100",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP101",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP102",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP103",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP104",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP105",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP106",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP107",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "CONFIRMATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP108",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP109",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "CANCELLATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP110",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP111",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "DEFERRED",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP112",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP113",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "MODIFICATION",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP114",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP115",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "CONDITIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP116",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP117",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP118",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "INFORMATIONAL",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP119",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP120",
+      "task_type": "base_language_intent_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "target_primary_intent": "UNKNOWN",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create one distinct, natural example in this language and intent. Include enough preceding conversation context. Do not mechanically translate a single template. Real examples require approved use and anonymisation."
+    },
+    {
+      "task_id": "EXP121",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP122",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP123",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP124",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP125",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP126",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP127",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP128",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP129",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP130",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP131",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP132",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP133",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP134",
+      "task_type": "code_mixed_coverage",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "target_primary_intent": "ROTATE_ACROSS_INTENTS",
+      "scenario_requirement": null,
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create naturally code-mixed text. Rotate across intents, scripts and spelling variations; avoid mechanical translations."
+    },
+    {
+      "task_id": "EXP135",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Short acknowledgement whose meaning depends on the seller's immediately preceding question",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP136",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer confirms but requests an address correction in the same message",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP137",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer says cancel, then immediately says proceed; resolve the contradiction",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP138",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer asks for a later delivery date without clearly confirming dispatch",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP139",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer provides an incomplete postal code or address detail",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP140",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer says the order is not theirs or may belong to another person",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP141",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer changes quantity after confirming the original quantity",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP142",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer uses a regional-language negation or polite refusal",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP143",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer sends an emoji-only response with insufficient context",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP144",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer asks a question about COD amount instead of confirming",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP145",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer gives conflicting delivery instructions across two turns",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP146",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer confirms only if a specific delivery condition is met",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP147",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer uses spelling variation or transliteration that changes interpretation",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP148",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer asks to change product variant or size",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP149",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer gives a partial phone or address correction that needs clarification",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    },
+    {
+      "task_id": "EXP150",
+      "task_type": "cross_language_edge_case",
+      "source_type_target": "synthetic_or_approved_real",
+      "language": {
+        "code": "any_supported",
+        "name": "Choose a language/code-mix"
+      },
+      "target_primary_intent": "REVIEW_AFTER_CREATION",
+      "scenario_requirement": "Customer sends multiple messages with a correction to an earlier message",
+      "conversation_context": null,
+      "customer_message": null,
+      "annotation_status": "not_created",
+      "review_status": "not_reviewed",
+      "split": "unassigned",
+      "instructions": "Create a realistic multi-turn example for this edge case. Specify language, preserve context, annotate all dimensions, and ensure the case is not a paraphrase of an existing record."
+    }
+  ],
+  "note": "Tasks are specifications, not messages. Populate, annotate and review before evaluation."
+}
