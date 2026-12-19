@@ -1,0 +1,93 @@
+{
+  "dataset": "PACT COD customer-intent evaluation corpus",
+  "version": "0.2-planning",
+  "target_total_records": 200,
+  "current_seed_records": 50,
+  "current_seed_status": "synthetic; provisional labels; human review pending",
+  "language_targets": {
+    "base_languages": [
+      {
+        "code": "en",
+        "name": "English",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "hi",
+        "name": "Hindi",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "ta",
+        "name": "Tamil",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "te",
+        "name": "Telugu",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "kn",
+        "name": "Kannada",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "ml",
+        "name": "Malayalam",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "bn",
+        "name": "Bengali",
+        "target_per_intent": 3,
+        "target_total": 21
+      },
+      {
+        "code": "mr",
+        "name": "Marathi",
+        "target_per_intent": 3,
+        "target_total": 21
+      }
+    ],
+    "code_mixed": [
+      {
+        "code": "hi-Latn-en",
+        "name": "Hinglish",
+        "target_total": 8
+      },
+      {
+        "code": "ta-Latn-en",
+        "name": "Tanglish",
+        "target_total": 8
+      }
+    ]
+  },
+  "intent_taxonomy": [
+    "CONFIRMATION",
+    "CANCELLATION",
+    "DEFERRED",
+    "MODIFICATION",
+    "CONDITIONAL",
+    "INFORMATIONAL",
+    "UNKNOWN"
+  ],
+  "balancing_rule": "At least 3 examples per base-language x primary-intent cell (8 x 7 x 3 = 168), plus 8 Hinglish, 8 Tanglish, and 16 cross-language edge cases = 200.",
+  "split_policy": {
+    "status": "not_yet_assigned",
+    "recommendation": {
+      "development": 0.6,
+      "validation": 0.2,
+      "holdout": 0.2
+    },
+    "rule": "Assign splits only after expansion, deduplication and human review. Group paraphrases/related conversations together so near-duplicates cannot leak across splits.",
+    "holdout": "Lock holdout before prompt tuning."
+  },
+  "taxonomy_note": "CONDITIONAL is retained as its own intent because a customer may agree only if a condition is met. Do not collapse it into INFORMATIONAL. Update the Step 3 annotation schema to include CONDITIONAL in primary_intent and secondary_intents before completing annotations.",
+  "privacy_and_provenance": "Real examples only after permitted use and anonymisation; all generated examples must be marked synthetic."
+}

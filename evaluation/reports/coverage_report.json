@@ -1,0 +1,489 @@
+{
+  "current_records": 50,
+  "target_records": 200,
+  "records_to_target": 150,
+  "source_counts": {
+    "synthetic": 50
+  },
+  "language_totals": {
+    "en": 6,
+    "hi": 6,
+    "ta": 6,
+    "te": 6,
+    "kn": 6,
+    "ml": 6,
+    "bn": 6,
+    "mr": 6,
+    "hi-Latn-en": 1,
+    "ta-Latn-en": 1
+  },
+  "language_intent_counts": {
+    "en": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "hi": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "ta": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "te": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "kn": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "ml": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "bn": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    },
+    "mr": {
+      "CONFIRMATION": 1,
+      "CANCELLATION": 1,
+      "DEFERRED": 1,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 1
+    }
+  },
+  "coverage_gaps": [
+    {
+      "language_code": "en",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "en",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "en",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "en",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "en",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "en",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "en",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "hi",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "hi",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "hi",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "hi",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "hi",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "hi",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "hi",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ta",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ta",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ta",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ta",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ta",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ta",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "ta",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "te",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "te",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "te",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "te",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "te",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "te",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "te",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "kn",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "kn",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "kn",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "kn",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "kn",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "kn",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "kn",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ml",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ml",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ml",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ml",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ml",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "ml",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "ml",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "bn",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "bn",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "bn",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "bn",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "bn",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "bn",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "bn",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "mr",
+      "intent": "CONFIRMATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "mr",
+      "intent": "CANCELLATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "mr",
+      "intent": "DEFERRED",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "mr",
+      "intent": "MODIFICATION",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "mr",
+      "intent": "CONDITIONAL",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    },
+    {
+      "language_code": "mr",
+      "intent": "INFORMATIONAL",
+      "current": 0,
+      "target": 3,
+      "gap": 3
+    },
+    {
+      "language_code": "mr",
+      "intent": "UNKNOWN",
+      "current": 1,
+      "target": 3,
+      "gap": 2
+    }
+  ],
+  "warning": "Counts use provisional seed labels for planning only, not reviewed ground truth."
+}
