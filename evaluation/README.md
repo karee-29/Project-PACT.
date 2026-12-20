@@ -1,4 +1,4 @@
-# PACT Evaluation Dataset — Step 1
+# PACT Evaluation Dataset 
 
 ## Contents
 - `raw/orders_raw.json`: 50 synthetic seed examples.
