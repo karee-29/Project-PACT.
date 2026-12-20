@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PACT Expanded Record",
+  "type": "object",
+  "required": [
+    "example_id",
+    "source_type",
+    "source_reference",
+    "language",
+    "conversation_context",
+    "customer_message",
+    "order_context",
+    "provenance_note"
+  ],
+  "properties": {
+    "example_id": {
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "synthetic",
+        "real_anonymised"
+      ]
+    },
+    "source_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "type": "object",
+      "required": [
+        "code",
+        "name"
+      ],
+      "properties": {
+        "code": {
+          "enum": [
+            "en",
+            "hi",
+            "ta",
+            "te",
+            "kn",
+            "ml",
+            "bn",
+            "mr",
+            "hi-Latn-en",
+            "ta-Latn-en"
+          ]
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "conversation_context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "customer_message": {
+      "type": "string",
+      "minLength": 1
+    },
+    "order_context": {
+      "type": "object",
+      "required": [
+        "payment_method",
+        "currency",
+        "cod_amount",
+        "address_complete",
+        "order_item"
+      ],
+      "properties": {
+        "payment_method": {
+          "const": "COD"
+        },
+        "currency": {
+          "const": "INR"
+        },
+        "cod_amount": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "address_complete": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "order_item": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}
