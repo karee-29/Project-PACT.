@@ -1,0 +1,31 @@
+{
+  "instructions": [
+    "Use only examples Saurabh explicitly permitted for this project and purpose.",
+    "Remove customer names, phone numbers, full addresses, emails, exact order IDs and tracking IDs.",
+    "Never upload raw screenshots or unredacted chat exports to GitHub.",
+    "Use neutral placeholders such as [CUSTOMER], [PHONE_REDACTED], [ADDRESS_REDACTED].",
+    "Keep identifiable raw exports in access-controlled storage; commit only approved anonymised text.",
+    "Do not invent or relabel synthetic examples as real."
+  ],
+  "records": [
+    {
+      "example_id": "REAL001",
+      "source_type": "real_anonymised",
+      "source_reference": "approved-source-reference",
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "[Anonymised preceding conversation]",
+      "customer_message": "[Anonymised customer message]",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Merchant-provided, anonymised, and permitted for this project."
+    }
+  ]
+}
