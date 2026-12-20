@@ -1,0 +1,9 @@
+{
+  "prediction_file": "C:\\Users\\thisi\\Documents\\Project PACT\\evaluation\\ai_predictions\\gemini_annotations_v1.jsonl",
+  "records_read": 200,
+  "unique_ids": 200,
+  "validation_errors": [],
+  "review_queue_count": 80,
+  "review_queue_file": "C:\\Users\\thisi\\Documents\\Project PACT\\evaluation\\ai_predictions\\review_queue_v1.csv",
+  "warning": "Gemini predictions are provisional model outputs, not human ground truth. Confidence is self-reported and uncalibrated."
+}
