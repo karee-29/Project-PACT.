@@ -1,0 +1,38 @@
+{
+  "records": 200,
+  "unique_ids": 200,
+  "source_counts": {
+    "synthetic": 200
+  },
+  "language_counts": {
+    "en": 23,
+    "hi": 23,
+    "ta": 23,
+    "te": 23,
+    "kn": 23,
+    "ml": 22,
+    "bn": 23,
+    "mr": 22,
+    "hi-Latn-en": 9,
+    "ta-Latn-en": 9
+  },
+  "intent_suggestion_counts": {
+    "CONFIRMATION": 26,
+    "CANCELLATION": 26,
+    "DEFERRED": 26,
+    "MODIFICATION": 34,
+    "UNKNOWN": 32,
+    "CONDITIONAL": 29,
+    "INFORMATIONAL": 27
+  },
+  "exact_duplicate_pairs": [],
+  "integrity_errors": [],
+  "human_reviewed_labels": 0,
+  "warnings": [
+    "All examples are synthetic; no real merchant data supplied yet.",
+    "All label suggestions are pending human review.",
+    "Exact duplicate checking does not detect semantic or translated duplicates.",
+    "Fluent reviewers must verify language naturalness and intent, especially edge cases.",
+    "Do not split into development/validation/holdout until review and leakage checks are complete."
+  ]
+}
