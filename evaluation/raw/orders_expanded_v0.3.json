@@ -1,0 +1,3821 @@
+{
+  "dataset_name": "PACT COD Order Intelligence Evaluation Dataset",
+  "version": "0.3",
+  "status": "expanded_synthetic_corpus_pending_human_annotation",
+  "record_count": 200,
+  "provenance_summary": {
+    "synthetic": 200,
+    "real_anonymised": 0
+  },
+  "intent_taxonomy": [
+    "CONFIRMATION",
+    "CANCELLATION",
+    "DEFERRED",
+    "MODIFICATION",
+    "CONDITIONAL",
+    "INFORMATIONAL",
+    "UNKNOWN"
+  ],
+  "records": [
+    {
+      "example_id": "SYN001",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall I dispatch your COD order?",
+      "customer_message": "Yes, please send it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN002",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Please confirm your order.",
+      "customer_message": "I don't want it anymore. Cancel it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN003",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "Let me check and tell you.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN004",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Is your address correct?",
+      "customer_message": "Change the flat number from 204 to 304.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN005",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall I dispatch your order?",
+      "customer_message": "Okay.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN006",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "Yes, but deliver only after Monday.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN007",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आपका COD ऑर्डर भेज दें?",
+      "customer_message": "हाँ, भेज दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN008",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर कन्फर्म करें।",
+      "customer_message": "मुझे यह ऑर्डर रद्द करना है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN009",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आज भेज दें?",
+      "customer_message": "कल बताऊँगा।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN010",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: पता सही है?",
+      "customer_message": "मकान नंबर 18 की जगह 81 लिखें।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN011",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या ऑर्डर भेज दें?",
+      "customer_message": "ठीक है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN012",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आज डिस्पैच करें?",
+      "customer_message": "हाँ, लेकिन शनिवार को डिलीवरी चाहिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN013",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: உங்கள் COD ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "ஆம், அனுப்புங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN014",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை உறுதிப்படுத்துங்கள்.",
+      "customer_message": "வேண்டாம், ரத்து செய்யுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN015",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+      "customer_message": "பிறகு சொல்கிறேன்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN016",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: முகவரி சரியா?",
+      "customer_message": "வீட்டு எண் 12 அல்ல, 21.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN017",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "சரி.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN018",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று அனுப்பலாமா?",
+      "customer_message": "ஆம், திங்கள் கிழமைக்குப் பிறகு வழங்குங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN019",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: మీ COD ఆర్డర్ పంపించవచ్చా?",
+      "customer_message": "అవును, పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN020",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "వద్దు, రద్దు చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN021",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపాలా?",
+      "customer_message": "తర్వాత చెబుతాను.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN022",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: చిరునామా సరైనదా?",
+      "customer_message": "ఫ్లాట్ నంబర్ 204 బదులు 304 పెట్టండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN023",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్ పంపించాలా?",
+      "customer_message": "సరే.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN024",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపించాలా?",
+      "customer_message": "అవును, ఆదివారం తర్వాత డెలివరీ చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN025",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಕಳುಹಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN026",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ದೃಢೀಕರಿಸಿ.",
+      "customer_message": "ಬೇಡ, ರದ್ದುಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN027",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ನಂತರ ತಿಳಿಸುತ್ತೇನೆ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN028",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ವಿಳಾಸ ಸರಿಯೇ?",
+      "customer_message": "ಮನೆ ಸಂಖ್ಯೆ 18 ಬದಲು 81 ಹಾಕಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN029",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಸರಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN030",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಶುಕ್ರವಾರದ ನಂತರ ತಲುಪಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN031",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ COD ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "അതെ, അയക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN032",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+      "customer_message": "വേണ്ട, റദ്ദാക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN033",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+      "customer_message": "പിന്നീട് പറയാം.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN034",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: വിലാസം ശരിയാണോ?",
+      "customer_message": "ഫ്ലാറ്റ് നമ്പർ 204 മാറ്റി 304 ആക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN035",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "ശരി.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN036",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് അയക്കട്ടേ?",
+      "customer_message": "അതെ, തിങ്കളാഴ്ചയ്ക്ക് ശേഷം എത്തിക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN037",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনার COD অর্ডারটি পাঠাব?",
+      "customer_message": "হ্যাঁ, পাঠান।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN038",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডার নিশ্চিত করুন।",
+      "customer_message": "না, বাতিল করুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN039",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "পরে জানাব।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN040",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: ঠিকানা সঠিক?",
+      "customer_message": "ফ্ল্যাট নম্বর ২০৪-এর বদলে ৩০৪ লিখুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN041",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডার পাঠাব?",
+      "customer_message": "ঠিক আছে।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN042",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "হ্যাঁ, শনিবারের পরে পৌঁছে দেবেন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN043",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुमची COD ऑर्डर पाठवू का?",
+      "customer_message": "हो, पाठवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN044",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर निश्चित करा.",
+      "customer_message": "नको, रद्द करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN045",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पाठवू का?",
+      "customer_message": "नंतर सांगतो.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN046",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: पत्ता बरोबर आहे का?",
+      "customer_message": "फ्लॅट नंबर २०४ ऐवजी ३०४ लिहा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN047",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर पाठवू का?",
+      "customer_message": "ठीक आहे.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN048",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पाठवू का?",
+      "customer_message": "हो, सोमवारनंतर पोहोचवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN049",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Order confirm kar du?",
+      "customer_message": "Haan bhai, bhej do but address mein Sector 14 hai, 15 nahi.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN050",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Order dispatch pannalama?",
+      "customer_message": "Seri, but Monday ku apram delivery pannunga.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic seed example; not sourced from Saurabh or Anti-Ordinary Paper Co."
+    },
+    {
+      "example_id": "SYN051",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Your COD order is ready. May we dispatch it?",
+      "customer_message": "Yes, please send it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN052",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Do you confirm the blue planner order?",
+      "customer_message": "I confirm. You can ship it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN053",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall we dispatch your COD parcel?",
+      "customer_message": "No, please cancel my order.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN054",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Do you still want the desk organiser?",
+      "customer_message": "I ordered by mistake. Cancel it.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN055",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch today?",
+      "customer_message": "I will check with my family and confirm tomorrow.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN056",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Please confirm your order.",
+      "customer_message": "Give me some time; I will reply later.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN057",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Is Flat 204 the correct address?",
+      "customer_message": "Change the flat number to 304.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN058",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: You ordered two packs. Shall we send them?",
+      "customer_message": "Please make it three packs instead.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN059",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch your COD order today?",
+      "customer_message": "Yes, but deliver it only after Monday.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN060",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall we send the parcel?",
+      "customer_message": "Yes, if the outer package does not show the product name.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN061",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Please confirm your COD order.",
+      "customer_message": "What is the total amount I need to pay?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN062",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Can we dispatch your order?",
+      "customer_message": "Which courier company will deliver it?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN063",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Shall we send the parcel today?",
+      "customer_message": "What is the expected delivery date?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN064",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Your order is ready. Should we dispatch?",
+      "customer_message": "Hmm, okay...",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN065",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Please confirm the COD order.",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN066",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आपका COD ऑर्डर तैयार है। क्या भेज दें?",
+      "customer_message": "हाँ, कृपया ऑर्डर भेज दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN067",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आप नीली डायरी का ऑर्डर कन्फर्म करते हैं?",
+      "customer_message": "जी हाँ, ऑर्डर कन्फर्म है।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN068",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आपका COD ऑर्डर भेज दें?",
+      "customer_message": "नहीं, मेरा ऑर्डर रद्द कर दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN069",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आप यह ऑर्डर लेना चाहते हैं?",
+      "customer_message": "गलती से ऑर्डर किया था, कैंसल कर दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN070",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आज ऑर्डर भेज दें?",
+      "customer_message": "घर पर पूछकर कल बताऊँगा।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN071",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: कृपया ऑर्डर कन्फर्म करें।",
+      "customer_message": "थोड़ा समय दीजिए, बाद में बताता हूँ।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN072",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: पता फ्लैट 204 दर्ज है, सही है?",
+      "customer_message": "फ्लैट नंबर 304 कर दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN073",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: दो पैक भेज दें?",
+      "customer_message": "दो की जगह तीन पैक भेजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN074",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या आज COD ऑर्डर भेज दें?",
+      "customer_message": "हाँ, लेकिन सोमवार के बाद डिलीवरी करना।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN075",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या पार्सल भेज सकते हैं?",
+      "customer_message": "हाँ, अगर बाहर प्रोडक्ट का नाम न लिखा हो।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN076",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: COD ऑर्डर कन्फर्म करें।",
+      "customer_message": "मुझे कुल कितने रुपये देने होंगे?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN077",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या ऑर्डर भेज दें?",
+      "customer_message": "कौन-सी कूरियर कंपनी डिलीवरी करेगी?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN078",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आज पार्सल भेज दें?",
+      "customer_message": "पहले डिलीवरी की तारीख बता दीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN079",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आपका ऑर्डर तैयार है, भेज दें?",
+      "customer_message": "देखते हैं, ठीक है...",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN080",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: COD ऑर्डर कन्फर्म करें।",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN081",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: உங்கள் COD ஆர்டர் தயாராக உள்ளது. அனுப்பலாமா?",
+      "customer_message": "ஆம், தயவுசெய்து ஆர்டரை அனுப்புங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN082",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: நீல டைரி ஆர்டரை உறுதிப்படுத்துகிறீர்களா?",
+      "customer_message": "ஆம், ஆர்டர் உறுதி. அனுப்பலாம்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN083",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: COD ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "வேண்டாம், எனது ஆர்டரை ரத்து செய்யுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN084",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இந்த ஆர்டர் வேண்டுமா?",
+      "customer_message": "தவறுதலாக ஆர்டர் செய்தேன். ரத்து செய்யுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN085",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "வீட்டில் கேட்டுவிட்டு நாளை சொல்கிறேன்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN086",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை உறுதிப்படுத்துங்கள்.",
+      "customer_message": "சிறிது நேரம் கொடுங்கள், பிறகு சொல்கிறேன்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN087",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: முகவரி Flat 204 என்று உள்ளது. சரியா?",
+      "customer_message": "Flat 304 என்று மாற்றுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN088",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இரண்டு பேக்குகள் அனுப்பலாமா?",
+      "customer_message": "இரண்டுக்கு பதிலாக மூன்று பேக்குகள் அனுப்புங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN089",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று COD ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "ஆம், ஆனால் திங்கட்கிழமைக்குப் பிறகுதான் டெலிவரி செய்யுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN090",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: பார்சலை அனுப்பலாமா?",
+      "customer_message": "ஆம், வெளிப்பொதியில் பொருளின் பெயர் இருக்கக்கூடாது.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN091",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: COD ஆர்டரை உறுதிப்படுத்துங்கள்.",
+      "customer_message": "மொத்தம் எவ்வளவு பணம் செலுத்த வேண்டும்?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN092",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "எந்த கூரியர் நிறுவனம் டெலிவரி செய்யும்?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN093",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: இன்று பார்சலை அனுப்பலாமா?",
+      "customer_message": "முதலில் டெலிவரி தேதியைச் சொல்லுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN094",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டர் தயாராக உள்ளது. அனுப்பலாமா?",
+      "customer_message": "ம்... சரி போல.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN095",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: COD ஆர்டரை உறுதிப்படுத்துங்கள்.",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN096",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: మీ COD ఆర్డర్ సిద్ధంగా ఉంది. పంపించవచ్చా?",
+      "customer_message": "అవును, దయచేసి ఆర్డర్ పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN097",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: నీలం డైరీ ఆర్డర్‌ను నిర్ధారిస్తున్నారా?",
+      "customer_message": "అవును, ఆర్డర్ ఖాయం. పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN098",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: మీ COD ఆర్డర్ పంపించవచ్చా?",
+      "customer_message": "వద్దు, నా ఆర్డర్‌ను రద్దు చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN099",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈ ఆర్డర్ కావాలా?",
+      "customer_message": "పొరపాటున ఆర్డర్ చేశాను. రద్దు చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN100",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు ఆర్డర్ పంపాలా?",
+      "customer_message": "ఇంట్లో అడిగి రేపు చెబుతాను.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN101",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "కొంత సమయం ఇవ్వండి, తర్వాత చెబుతాను.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN102",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: చిరునామాలో ఫ్లాట్ 204 ఉంది. సరైనదేనా?",
+      "customer_message": "ఫ్లాట్ నంబర్ 304గా మార్చండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN103",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: రెండు ప్యాక్‌లు పంపాలా?",
+      "customer_message": "రెండుకు బదులుగా మూడు ప్యాక్‌లు పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN104",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు COD ఆర్డర్ పంపవచ్చా?",
+      "customer_message": "అవును, కానీ సోమవారం తర్వాతే డెలివరీ చేయండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN105",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: పార్సెల్ పంపవచ్చా?",
+      "customer_message": "అవును, బయట ప్యాకెట్‌పై వస్తువు పేరు రాయకండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN106",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: COD ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "మొత్తం ఎంత చెల్లించాలి?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN107",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్ పంపించవచ్చా?",
+      "customer_message": "ఏ కొరియర్ సంస్థ డెలివరీ చేస్తుంది?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN108",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పార్సెల్ పంపాలా?",
+      "customer_message": "ముందుగా డెలివరీ తేదీ చెప్పండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN109",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: మీ ఆర్డర్ సిద్ధంగా ఉంది. పంపాలా?",
+      "customer_message": "చూద్దాం, సరే అనుకుంటా.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN110",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: COD ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN111",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ COD ಆರ್ಡರ್ ಸಿದ್ಧವಾಗಿದೆ. ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ದಯವಿಟ್ಟು ಆರ್ಡರ್ ಕಳುಹಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN112",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನೀಲಿ ಡೈರಿಯ ಆರ್ಡರ್ ಖಚಿತಪಡಿಸುತ್ತೀರಾ?",
+      "customer_message": "ಹೌದು, ಆರ್ಡರ್ ಖಚಿತ. ಕಳುಹಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN113",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಬೇಡ, ನನ್ನ ಆರ್ಡರ್ ರದ್ದುಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN114",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಈ ಆರ್ಡರ್ ಬೇಕೇ?",
+      "customer_message": "ತಪ್ಪಾಗಿ ಆರ್ಡರ್ ಮಾಡಿದ್ದೇನೆ. ರದ್ದುಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN115",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಮನೆಯಲ್ಲಿ ಕೇಳಿ ನಾಳೆ ತಿಳಿಸುತ್ತೇನೆ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN116",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ದಯವಿಟ್ಟು ಆರ್ಡರ್ ಖಚಿತಪಡಿಸಿ.",
+      "customer_message": "ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ, ನಂತರ ಹೇಳುತ್ತೇನೆ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN117",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ವಿಳಾಸದಲ್ಲಿ ಫ್ಲಾಟ್ 204 ಇದೆ. ಸರಿಯೇ?",
+      "customer_message": "ಫ್ಲಾಟ್ ಸಂಖ್ಯೆ 304 ಎಂದು ಬದಲಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN118",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಎರಡು ಪ್ಯಾಕ್ ಕಳುಹಿಸಬೇಕೇ?",
+      "customer_message": "ಎರಡರ ಬದಲು ಮೂರು ಪ್ಯಾಕ್ ಕಳುಹಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN119",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಆದರೆ ಸೋಮವಾರದ ನಂತರವೇ ಡೆಲಿವರಿ ಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN120",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಪಾರ್ಸೆಲ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಹೊರಗಿನ ಪ್ಯಾಕೆಟ್‌ನಲ್ಲಿ ವಸ್ತುವಿನ ಹೆಸರು ಬೇಡ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN121",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: COD ಆರ್ಡರ್ ಖಚಿತಪಡಿಸಿ.",
+      "customer_message": "ಒಟ್ಟು ಎಷ್ಟು ಹಣ ಪಾವತಿಸಬೇಕು?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN122",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಯಾವ ಕೊರಿಯರ್ ಕಂಪನಿ ಡೆಲಿವರಿ ಮಾಡುತ್ತದೆ?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN123",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಇಂದು ಪಾರ್ಸೆಲ್ ಕಳುಹಿಸಬೇಕೇ?",
+      "customer_message": "ಮೊದಲು ಡೆಲಿವರಿ ದಿನಾಂಕ ತಿಳಿಸಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN124",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ನಿಮ್ಮ ಆರ್ಡರ್ ಸಿದ್ಧವಾಗಿದೆ. ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ನೋಡೋಣ, ಸರಿ ಇರಬಹುದು.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN125",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: COD ಆರ್ಡರ್ ಖಚಿತಪಡಿಸಿ.",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN126",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ COD ഓർഡർ തയ്യാറാണ്. അയക്കട്ടേ?",
+      "customer_message": "അതെ, ദയവായി ഓർഡർ അയക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN127",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നീല ഡയറിയുടെ ഓർഡർ സ്ഥിരീകരിക്കാമോ?",
+      "customer_message": "അതെ, ഓർഡർ ഉറപ്പാണ്. അയക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN128",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ COD ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "വേണ്ട, എന്റെ ഓർഡർ റദ്ദാക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN129",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഈ ഓർഡർ വേണോ?",
+      "customer_message": "തെറ്റായി ഓർഡർ ചെയ്തു. റദ്ദാക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN130",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "വീട്ടിൽ ചോദിച്ചിട്ട് നാളെ പറയാം.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN131",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+      "customer_message": "കുറച്ച് സമയം തരൂ, പിന്നെ അറിയിക്കാം.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN132",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: വിലാസത്തിൽ ഫ്ലാറ്റ് 204 ആണ്. ശരിയാണോ?",
+      "customer_message": "ഫ്ലാറ്റ് നമ്പർ 304 ആക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN133",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: രണ്ട് പാക്കുകൾ അയക്കട്ടേ?",
+      "customer_message": "രണ്ടിന് പകരം മൂന്ന് പാക്കുകൾ അയക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN134",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് COD ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "അതെ, പക്ഷേ തിങ്കളാഴ്ചയ്ക്ക് ശേഷം മാത്രം എത്തിക്കൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN135",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: പാർസൽ അയക്കാമോ?",
+      "customer_message": "അതെ, പുറത്തെ പാക്കറ്റിൽ ഉൽപ്പന്നത്തിന്റെ പേര് എഴുതരുത്.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN136",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: COD ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+      "customer_message": "ആകെ എത്ര രൂപ നൽകണം?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN137",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "ഏത് കൊറിയർ കമ്പനിയാണ് എത്തിക്കുന്നത്?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN138",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഇന്ന് പാർസൽ അയക്കട്ടേ?",
+      "customer_message": "ആദ്യം ഡെലിവറി തീയതി പറയൂ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN139",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: നിങ്ങളുടെ ഓർഡർ തയ്യാറാണ്. അയക്കട്ടേ?",
+      "customer_message": "നോക്കാം, ശരിയെന്ന് തോന്നുന്നു.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN140",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: COD ഓർഡർ സ്ഥിരീകരിക്കൂ.",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN141",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনার COD অর্ডার প্রস্তুত। পাঠিয়ে দেব?",
+      "customer_message": "হ্যাঁ, দয়া করে অর্ডারটি পাঠান।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN142",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: নীল ডায়েরির অর্ডার নিশ্চিত করছেন?",
+      "customer_message": "হ্যাঁ, অর্ডার নিশ্চিত। পাঠিয়ে দিন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN143",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনার COD অর্ডারটি পাঠাব?",
+      "customer_message": "না, আমার অর্ডারটি বাতিল করুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN144",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনি কি এই অর্ডারটি নিতে চান?",
+      "customer_message": "ভুল করে অর্ডার করেছি, বাতিল করুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN145",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ অর্ডারটি পাঠাব?",
+      "customer_message": "বাড়িতে কথা বলে কাল জানাব।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN146",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: দয়া করে অর্ডার নিশ্চিত করুন।",
+      "customer_message": "একটু সময় দিন, পরে জানাচ্ছি।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN147",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: ঠিকানায় ফ্ল্যাট ২০৪ লেখা আছে। ঠিক তো?",
+      "customer_message": "ফ্ল্যাট নম্বর ৩০৪ করে দিন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN148",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: দুই প্যাক পাঠাব?",
+      "customer_message": "দুটির বদলে তিনটি প্যাক পাঠান।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN149",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ COD অর্ডার পাঠাব?",
+      "customer_message": "হ্যাঁ, তবে সোমবারের পরে ডেলিভারি করবেন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN150",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: পার্সেল পাঠাতে পারি?",
+      "customer_message": "হ্যাঁ, বাইরের প্যাকেটে পণ্যের নাম লিখবেন না।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN151",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: COD অর্ডার নিশ্চিত করুন।",
+      "customer_message": "মোট কত টাকা দিতে হবে?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN152",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডারটি পাঠাব?",
+      "customer_message": "কোন কুরিয়ার সংস্থা ডেলিভারি করবে?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN153",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পার্সেল পাঠাব?",
+      "customer_message": "আগে ডেলিভারির তারিখ বলুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN154",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আপনার অর্ডার প্রস্তুত। পাঠাব?",
+      "customer_message": "দেখা যাক, ঠিক আছে বোধহয়।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN155",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: COD অর্ডার নিশ্চিত করুন।",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN156",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुमची COD ऑर्डर तयार आहे. पाठवू का?",
+      "customer_message": "हो, कृपया ऑर्डर पाठवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN157",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: निळ्या डायरीची ऑर्डर निश्चित करता का?",
+      "customer_message": "हो, ऑर्डर निश्चित आहे. पाठवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN158",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुमची COD ऑर्डर पाठवू का?",
+      "customer_message": "नको, माझी ऑर्डर रद्द करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN159",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुम्हाला ही ऑर्डर हवी आहे का?",
+      "customer_message": "चुकून ऑर्डर केली. कृपया रद्द करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN160",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज ऑर्डर पाठवू का?",
+      "customer_message": "घरी विचारून उद्या सांगतो.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN161",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: कृपया ऑर्डर निश्चित करा.",
+      "customer_message": "थोडा वेळ द्या, नंतर सांगतो.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN162",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: पत्त्यावर फ्लॅट 204 आहे. बरोबर आहे का?",
+      "customer_message": "फ्लॅट क्रमांक 304 करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN163",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: दोन पॅक पाठवू का?",
+      "customer_message": "दोनऐवजी तीन पॅक पाठवा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN164",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज COD ऑर्डर पाठवू का?",
+      "customer_message": "हो, पण सोमवारनंतरच डिलिव्हरी करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN165",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: पार्सल पाठवू का?",
+      "customer_message": "हो, बाहेरील पॅकेटवर वस्तूचे नाव लिहू नका.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN166",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: COD ऑर्डर निश्चित करा.",
+      "customer_message": "एकूण किती पैसे द्यावे लागतील?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN167",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर पाठवू का?",
+      "customer_message": "कोणती कुरिअर कंपनी डिलिव्हरी करेल?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN168",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: आज पार्सल पाठवू का?",
+      "customer_message": "आधी डिलिव्हरीची तारीख सांगा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN169",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: तुमची ऑर्डर तयार आहे. पाठवू का?",
+      "customer_message": "बघूया, ठीक असेल बहुतेक.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN170",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: COD ऑर्डर निश्चित करा.",
+      "customer_message": "👍",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for base_language_balancing; not merchant-provided."
+    },
+    {
+      "example_id": "SYN171",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Aapka COD order ready hai, dispatch kar dein?",
+      "customer_message": "Haan, bhej dijiye. Order confirm hai.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN172",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Parcel ship kar dein?",
+      "customer_message": "Nahi, please mera order cancel kar do.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN173",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Aaj dispatch karna hai?",
+      "customer_message": "Thoda time do, main ghar pe confirm karke bataunga.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN174",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Address Sector 14, flat 204 hai. Correct?",
+      "customer_message": "Flat 304 kar do, baaki same rakho.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN175",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Order dispatch kar dein?",
+      "customer_message": "Haan, but Monday ke baad hi delivery karna.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN176",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: COD order confirm kar dein?",
+      "customer_message": "Total amount kitna pay karna padega?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN177",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Aaj parcel bhej dein?",
+      "customer_message": "Haan matlab... dekhte hain.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN178",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Ungaloda COD order dispatch pannalama?",
+      "customer_message": "Aama, order confirm. Send pannunga.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN179",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Parcel ship pannattuma?",
+      "customer_message": "Vendaam, order cancel pannunga please.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN180",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Innaiku dispatch pannalama?",
+      "customer_message": "Konjam time kudunga, evening solluren.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN181",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Flat 204 address correct ah?",
+      "customer_message": "Flat 304 nu change pannunga, same street.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN182",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Ippo dispatch pannalama?",
+      "customer_message": "Aama, but Monday ku apram delivery pannunga.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN183",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: COD order confirm pannunga.",
+      "customer_message": "Total amount evlo pay pannanum?",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN184",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Parcel anuppalama?",
+      "customer_message": "Seri... maybe later.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for code_mixed; not merchant-provided."
+    },
+    {
+      "example_id": "SYN185",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: Should I dispatch the order now?",
+      "customer_message": "Okay.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN186",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: क्या ऑर्डर भेज दें?",
+      "customer_message": "हाँ, लेकिन पहले पता सही कर लीजिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN187",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: ஆர்டரை அனுப்பலாமா?",
+      "customer_message": "அனுப்புங்கள்... வேண்டாம், ஒரு நிமிடம். முதலில் என்னிடம் கேளுங்கள்.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN188",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఈరోజు పంపించాలా?",
+      "customer_message": "అవును, కానీ వచ్చే వారం వరకు పంపవద్దు.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN189",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಇದು ನನ್ನ ಆರ್ಡರ್ ಅಲ್ಲ, ಆದರೆ ವಿಳಾಸ ನನ್ನದೇ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN190",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ml",
+        "name": "Malayalam"
+      },
+      "conversation_context": "വിൽപ്പനക്കാരൻ: ഓർഡർ അയക്കട്ടേ?",
+      "customer_message": "അതെ, പക്ഷേ ഫോൺ നമ്പറിന്റെ അവസാന അക്കങ്ങൾ തെറ്റാണ്.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN191",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: আজ পাঠাব?",
+      "customer_message": "হ্যাঁ, তবে আগে মোট দামটা বলুন।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN192",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "mr",
+        "name": "Marathi"
+      },
+      "conversation_context": "विक्रेता: ऑर्डर पाठवू का?",
+      "customer_message": "नको, म्हणजे हो... आधी मला फोन करा.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN193",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi-Latn-en",
+        "name": "Hinglish"
+      },
+      "conversation_context": "Seller: Dispatch kar dein?",
+      "customer_message": "Haan, send karo, but address mein pin code galat hai.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN194",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta-Latn-en",
+        "name": "Tanglish"
+      },
+      "conversation_context": "Seller: Order confirm pannalama?",
+      "customer_message": "Aama, but quantity two illa three venum.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN195",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "en",
+        "name": "English"
+      },
+      "conversation_context": "Seller: We have one blue bottle on your COD order. Confirm?",
+      "customer_message": "Yes, send the red one.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN196",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "hi",
+        "name": "Hindi"
+      },
+      "conversation_context": "विक्रेता: आपका COD ऑर्डर भेज दें?",
+      "customer_message": "मेरे भाई ने मना किया है, लेकिन मुझे चाहिए।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN197",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "ta",
+        "name": "Tamil"
+      },
+      "conversation_context": "விற்பனையாளர்: நாளை டெலிவரி செய்யலாமா?",
+      "customer_message": "நாளை வேண்டாம், நாளை மறுநாள் சரி.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN198",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "te",
+        "name": "Telugu"
+      },
+      "conversation_context": "విక్రేత: ఆర్డర్‌ను నిర్ధారించండి.",
+      "customer_message": "పాత ఆర్డర్‌ను రద్దు చేసి కొత్తదాన్ని పంపండి.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN199",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "kn",
+        "name": "Kannada"
+      },
+      "conversation_context": "ಮಾರಾಟಗಾರ: COD ಆರ್ಡರ್ ಕಳುಹಿಸಬಹುದೇ?",
+      "customer_message": "ಹೌದು, ಆದರೆ ಪ್ಯಾಕೆಟ್ ತೆರೆದಿರಬಾರದು ಮತ್ತು ಕರೆ ಮಾಡಿ.",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    },
+    {
+      "example_id": "SYN200",
+      "source_type": "synthetic",
+      "source_reference": null,
+      "language": {
+        "code": "bn",
+        "name": "Bengali"
+      },
+      "conversation_context": "বিক্রেতা: অর্ডারটি পাঠাব?",
+      "customer_message": "আগের ঠিকানায় নয়, নতুন ঠিকানা পরে পাঠাব।",
+      "order_context": {
+        "payment_method": "COD",
+        "currency": "INR",
+        "cod_amount": null,
+        "address_complete": null,
+        "order_item": null
+      },
+      "provenance_note": "Synthetic example for edge_case; not merchant-provided."
+    }
+  ]
+}
