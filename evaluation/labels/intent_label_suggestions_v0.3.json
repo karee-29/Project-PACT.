@@ -1,0 +1,2007 @@
+{
+  "dataset_version": "0.3",
+  "status": "suggestions_only_pending_human_review",
+  "warning": "No label is represented as human-reviewed ground truth. Independently review all 200 labels, especially edge cases.",
+  "records": [
+    {
+      "example_id": "SYN001",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN002",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN003",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN004",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN005",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN006",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN007",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN008",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN009",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN010",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN011",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN012",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN013",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN014",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN015",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN016",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN017",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN018",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN019",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN020",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN021",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN022",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN023",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN024",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN025",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN026",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN027",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN028",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN029",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN030",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN031",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN032",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN033",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN034",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN035",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN036",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN037",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN038",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN039",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN040",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN041",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN042",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN043",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN044",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN045",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN046",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN047",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN048",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN049",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN050",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "legacy_seed_mapping",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Mapped provisional seed label; verify against full context."
+    },
+    {
+      "example_id": "SYN051",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN052",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN053",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN054",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN055",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN056",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN057",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN058",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN059",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN060",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN061",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN062",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN063",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN064",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN065",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN066",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN067",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN068",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN069",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN070",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN071",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN072",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN073",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN074",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN075",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN076",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN077",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN078",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN079",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN080",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN081",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN082",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN083",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN084",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN085",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN086",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN087",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN088",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN089",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN090",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN091",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN092",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN093",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN094",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN095",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN096",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN097",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN098",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN099",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN100",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN101",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN102",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN103",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN104",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN105",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN106",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN107",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN108",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN109",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN110",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN111",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN112",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN113",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN114",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN115",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN116",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN117",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN118",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN119",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN120",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN121",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN122",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN123",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN124",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN125",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN126",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN127",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN128",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN129",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN130",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN131",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN132",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN133",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN134",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN135",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN136",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN137",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN138",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN139",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN140",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN141",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN142",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN143",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN144",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN145",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN146",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN147",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN148",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN149",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN150",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN151",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN152",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN153",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN154",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN155",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN156",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN157",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN158",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN159",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN160",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN161",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN162",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN163",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN164",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN165",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN166",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN167",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN168",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN169",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN170",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for base_language_balancing; requires independent human review."
+    },
+    {
+      "example_id": "SYN171",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN172",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN173",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN174",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN175",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN176",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN177",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN178",
+      "primary_intent_suggestion": "CONFIRMATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN179",
+      "primary_intent_suggestion": "CANCELLATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN180",
+      "primary_intent_suggestion": "DEFERRED",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN181",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN182",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN183",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN184",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for code_mixed; requires independent human review."
+    },
+    {
+      "example_id": "SYN185",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN186",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN187",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN188",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN189",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN190",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN191",
+      "primary_intent_suggestion": "INFORMATIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN192",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN193",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN194",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN195",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN196",
+      "primary_intent_suggestion": "UNKNOWN",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN197",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN198",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN199",
+      "primary_intent_suggestion": "CONDITIONAL",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    },
+    {
+      "example_id": "SYN200",
+      "primary_intent_suggestion": "MODIFICATION",
+      "label_source": "synthetic_author_suggestion",
+      "annotation_status": "pending_human_review",
+      "review_status": "not_reviewed",
+      "annotator_id": null,
+      "reviewer_id": null,
+      "rationale": "Suggested label for edge_case; requires independent human review."
+    }
+  ]
+}
