@@ -1,0 +1,20 @@
+{
+    "dataset_name": "PACT Human-Reviewed Ground Truth",
+    "version": "v1",
+    "record_count": 15,
+    "source_file": "evaluation/human_review/ground_truth_candidates_v1.csv",
+    "review_method": "AI-assisted, single human reviewer",
+    "verified_records": 15,
+    "unresolved_language_records": 85,
+    "unresolved_records_included": false,
+    "excluded_from_verified_evaluation": 85,
+    "independent_double_annotation": false,
+    "inter_annotator_agreement_calculated": false,
+    "limitations": [
+        "Small pilot evaluation dataset.",
+        "Single-reviewer annotation process.",
+        "Not representative of all eight target languages.",
+        "85 language-escalated records are excluded.",
+        "Results must not be generalized to all Indian COD customers."
+    ]
+}
