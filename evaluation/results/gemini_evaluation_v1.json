@@ -1,0 +1,171 @@
+{
+  "project": "PACT",
+  "evaluation_version": "v1",
+  "generated_at": "2026-12-20T21:30:20.531911+00:00",
+  "dataset": "evaluation\\ground_truth\\ground_truth_v1.csv",
+  "evaluation_method": "Gemini predictions compared against frozen human-reviewed labels",
+  "reviewer_count": 1,
+  "evaluated_records": 15,
+  "overall": {
+    "support": 15,
+    "correct_predictions": 11,
+    "incorrect_predictions": 4,
+    "accuracy": 0.7333333333333333,
+    "macro_precision": 0.7222222222222222,
+    "macro_recall": 0.6833333333333332,
+    "macro_f1": 0.6931818181818182,
+    "weighted_f1": 0.753030303030303,
+    "macro_average_classes": 6,
+    "per_class": {
+      "CONFIRMATION": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "CANCELLATION": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DEFERRED": {
+        "support": 5,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.7499999999999999
+      },
+      "MODIFICATION": {
+        "support": 5,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      },
+      "CONDITIONAL": {
+        "support": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "INFORMATIONAL": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "UNKNOWN": {
+        "support": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    }
+  },
+  "confusion_matrix": {
+    "CONFIRMATION": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "CANCELLATION": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 1,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "DEFERRED": {
+      "CONFIRMATION": 2,
+      "CANCELLATION": 0,
+      "DEFERRED": 3,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "MODIFICATION": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 5,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "CONDITIONAL": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 1,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "INFORMATIONAL": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 1,
+      "UNKNOWN": 0
+    },
+    "UNKNOWN": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    }
+  },
+  "misclassified_examples": [
+    {
+      "example_id": "SYN196",
+      "language_code": "hi",
+      "predicted_intent": "CONDITIONAL",
+      "human_final_intent": "CONFIRMATION",
+      "human_decision": "CHANGE_LABEL",
+      "human_notes": "Customer says brother refused but they still want it; needs quick call before dispatch."
+    },
+    {
+      "example_id": "SYN175",
+      "language_code": "hi-Latn-en",
+      "predicted_intent": "MODIFICATION",
+      "human_final_intent": "CONDITIONAL",
+      "human_decision": "CHANGE_LABEL",
+      "human_notes": "Confirmed only on condition of delivery after Monday; hold dispatch until then."
+    },
+    {
+      "example_id": "SYN155",
+      "language_code": "bn",
+      "predicted_intent": "CONFIRMATION",
+      "human_final_intent": "DEFERRED",
+      "human_decision": "CHANGE_LABEL",
+      "human_notes": "Emoji-only thumbs up is ambiguous for COD dispatch; keep on hold and verify explicitly before shipping."
+    },
+    {
+      "example_id": "SYN065",
+      "language_code": "en",
+      "predicted_intent": "CONFIRMATION",
+      "human_final_intent": "DEFERRED",
+      "human_decision": "CHANGE_LABEL",
+      "human_notes": "Emoji-only thumbs up is ambiguous for COD dispatch; keep on hold and verify explicitly before shipping."
+    }
+  ],
+  "limitations": [
+    "Only 15 manually reviewed records were evaluated.",
+    "The dataset is a small pilot sample and is not representative.",
+    "85 language-escalated records were excluded.",
+    "The review process used one reviewer, without independent double annotation.",
+    "UNKNOWN has no examples in this evaluation dataset.",
+    "Metrics do not establish production readiness or real-world RTO reduction."
+  ]
+}

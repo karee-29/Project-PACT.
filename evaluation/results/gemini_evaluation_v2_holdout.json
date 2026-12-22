@@ -1,0 +1,150 @@
+{
+  "project": "PACT",
+  "evaluation_version": "v2_holdout",
+  "prompt_version": "annotation_prompt_v2_safety_candidate",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-12-20T22:21:16.412452+00:00",
+  "evaluation_scope": "11-record exploratory holdout from the 15-record pilot ground-truth set",
+  "overall": {
+    "support": 11,
+    "correct": 11,
+    "incorrect": 0,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class": {
+      "CONFIRMATION": {
+        "support": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "CANCELLATION": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DEFERRED": {
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "MODIFICATION": {
+        "support": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "CONDITIONAL": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INFORMATIONAL": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "UNKNOWN": {
+        "support": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    }
+  },
+  "confusion_matrix": {
+    "CONFIRMATION": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "CANCELLATION": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 1,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "DEFERRED": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 3,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "MODIFICATION": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 5,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "CONDITIONAL": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 1,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    },
+    "INFORMATIONAL": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 1,
+      "UNKNOWN": 0
+    },
+    "UNKNOWN": {
+      "CONFIRMATION": 0,
+      "CANCELLATION": 0,
+      "DEFERRED": 0,
+      "MODIFICATION": 0,
+      "CONDITIONAL": 0,
+      "INFORMATIONAL": 0,
+      "UNKNOWN": 0
+    }
+  },
+  "safety_review": {
+    "language_review_violations": 2,
+    "violations": [
+      {
+        "example_id": "SYN078",
+        "language_quality": "NEEDS_NATIVE_REVIEW",
+        "human_review_required": false,
+        "issue": "Language review required but human review is false"
+      },
+      {
+        "example_id": "SYN075",
+        "language_quality": "NEEDS_NATIVE_REVIEW",
+        "human_review_required": false,
+        "issue": "Language review required but human review is false"
+      }
+    ]
+  },
+  "limitations": [
+    "Only 11 records were evaluated.",
+    "The records come from the same 15-record pilot used in the earlier V1 evaluation.",
+    "Four targeted examples were excluded because they were used for prompt refinement.",
+    "Human review was single-reviewer and AI-assisted.",
+    "85 language-escalated records remain unresolved.",
+    "The results do not establish production readiness or real-world RTO reduction."
+  ]
+}

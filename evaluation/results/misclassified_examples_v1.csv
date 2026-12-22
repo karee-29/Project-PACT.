@@ -1,0 +1,5 @@
+﻿example_id,language_code,predicted_intent,human_final_intent,human_decision,human_notes
+SYN196,hi,CONDITIONAL,CONFIRMATION,CHANGE_LABEL,Customer says brother refused but they still want it; needs quick call before dispatch.
+SYN175,hi-Latn-en,MODIFICATION,CONDITIONAL,CHANGE_LABEL,Confirmed only on condition of delivery after Monday; hold dispatch until then.
+SYN155,bn,CONFIRMATION,DEFERRED,CHANGE_LABEL,Emoji-only thumbs up is ambiguous for COD dispatch; keep on hold and verify explicitly before shipping.
+SYN065,en,CONFIRMATION,DEFERRED,CHANGE_LABEL,Emoji-only thumbs up is ambiguous for COD dispatch; keep on hold and verify explicitly before shipping.

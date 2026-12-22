@@ -1,0 +1,127 @@
+{
+  "project": "PACT",
+  "phase": 3,
+  "manifest_version": "v2",
+  "created_at_utc": "2026-12-21T18:34:10.275610+00:00",
+  "artifact_count": 23,
+  "integrity_algorithm": "SHA-256",
+  "evaluation_scope": "Synthetic pilot dataset and exploratory holdout",
+  "production_ready": false,
+  "artifacts": [
+    {
+      "path": "prompts/annotation_prompt_v1.md",
+      "size_bytes": 3156,
+      "sha256": "17d606bfaea422fa9087362ea3b7d758661368a707f1dd7c969c418a05431bc6"
+    },
+    {
+      "path": "prompts/annotation_prompt_v2.md",
+      "size_bytes": 5496,
+      "sha256": "ef4534c6b2fce0d9ddd2ea0c2fcd36b76d329922eb128d199e464df6e036d682"
+    },
+    {
+      "path": "scripts/gemini_annotator.py",
+      "size_bytes": 7339,
+      "sha256": "2a48475cbf8179d058b7ef1ea4ccdb9dd98d6d18a8b81b936c1364ce8847d35c"
+    },
+    {
+      "path": "scripts/gemini_annotator_v2.py",
+      "size_bytes": 3755,
+      "sha256": "d573854df339dc132f7739e4cdd86b4a0609b327d7f3b90c30f5e411ea1ae543"
+    },
+    {
+      "path": "scripts/gemini_annotator_v2_holdout.py",
+      "size_bytes": 3847,
+      "sha256": "8001272977e4517e9c8ce83605b1977b84a1ce917520f5ece2da4b505b5818aa"
+    },
+    {
+      "path": "scripts/annotation_validator.py",
+      "size_bytes": 3927,
+      "sha256": "c67cb7cc843611bcc429eae8a666e539b45486e1e29256b05b8bb71adf7f9e7a"
+    },
+    {
+      "path": "scripts/validate_human_review.py",
+      "size_bytes": 5571,
+      "sha256": "95ea4ee423e257d6ce76503a3d85e8e492a26964505c3af5a78de4730c2bdbdb"
+    },
+    {
+      "path": "scripts/freeze_ground_truth.py",
+      "size_bytes": 2669,
+      "sha256": "70fc4dedbfb9d64d48ea0f1a96a9a587cde19971cbb6ec697440943f074a5661"
+    },
+    {
+      "path": "scripts/evaluate_frozen_ground_truth.py",
+      "size_bytes": 9446,
+      "sha256": "24c79a08b30074f164613de7216cd7d548ca6eae85e944deec7b5c18dc54d009"
+    },
+    {
+      "path": "scripts/evaluate_v2_holdout.py",
+      "size_bytes": 8527,
+      "sha256": "09e1616f932aa64f3b8abab679e5b0132647185987f53ef4182be1b10d445318"
+    },
+    {
+      "path": "scripts/safety_policy.py",
+      "size_bytes": 1396,
+      "sha256": "0170999ccf931b0c91078d579e106947303b1e172acc348e9185903f8832234a"
+    },
+    {
+      "path": "scripts/test_safety_policy.py",
+      "size_bytes": 1745,
+      "sha256": "1877cea4c04483278787bc738a5c4c44814c2f72271109a89491f6a9c855389e"
+    },
+    {
+      "path": "scripts/apply_safety_policy_to_holdout_v2.py",
+      "size_bytes": 2315,
+      "sha256": "fe3913477d7ac8375b3fa1f44817313be294d9e787aa2c6f2ea45a9bf7dbd152"
+    },
+    {
+      "path": "scripts/audit_safety_policy.py",
+      "size_bytes": 3081,
+      "sha256": "f4309dcfe8e2ff0677cdacd64be8441c85fec9d2c6128acec4fe6fbbbed18ec6"
+    },
+    {
+      "path": "evaluation/ground_truth/ground_truth_v1.csv",
+      "size_bytes": 11879,
+      "sha256": "52b7b91ed4a9dd1a3464e6311804baef84568bbacaf386a26ff69fbe30e7479f"
+    },
+    {
+      "path": "evaluation/ai_predictions/gemini_annotations_v2_holdout.jsonl",
+      "size_bytes": 9375,
+      "sha256": "9f0a1dcfd01fcc0317ec54f7c86e8bf8367e1d4b90d9331cd23226b58308b523"
+    },
+    {
+      "path": "evaluation/ai_predictions/gemini_annotations_v2_holdout_policy_enforced_v2.jsonl",
+      "size_bytes": 13400,
+      "sha256": "68e0bb94c9087cbf562b993e7090e54bc179acbf53b25a783365f5010286c993"
+    },
+    {
+      "path": "evaluation/results/gemini_evaluation_v1.json",
+      "size_bytes": 4820,
+      "sha256": "12552ec6a8a607b3607788ab8204a0a59fda404a87eec6602573c9f35b9a9adb"
+    },
+    {
+      "path": "evaluation/results/gemini_evaluation_v1.md",
+      "size_bytes": 2076,
+      "sha256": "cbb66cc826f11b2ea9d749166ec4d9f7cbaf313adc3a8e723493c9f54a24e4b6"
+    },
+    {
+      "path": "evaluation/results/gemini_evaluation_v2_holdout.json",
+      "size_bytes": 3797,
+      "sha256": "45770fb803c2e8331b248b3ae303b29ae342c1695e1dabf95571285850a36b2d"
+    },
+    {
+      "path": "evaluation/results/gemini_evaluation_v2_holdout.md",
+      "size_bytes": 1383,
+      "sha256": "dcd6ef674a8c874fc4a0c18753d8d61abc586a121770e2e5c26fbc47a36a4c7e"
+    },
+    {
+      "path": "evaluation/results/phase3_final_safety_evaluation_v1.md",
+      "size_bytes": 7022,
+      "sha256": "3851d816f43fe9292f967d87328e1cfb8d1e50cb220f0e08d179e60cadb04c87"
+    },
+    {
+      "path": "evaluation/taxonomy/annotation_taxonomy_adjudication_v1.md",
+      "size_bytes": 4498,
+      "sha256": "fa5b9ad5db274ec8c01df540724e76e77db9662e6dd4df41ea02bbd51f986e8e"
+    }
+  ]
+}
