@@ -1,0 +1,17 @@
+{
+  "review_version": "v1",
+  "flagged_records": 80,
+  "spot_check_records": 20,
+  "combined_records": 100,
+  "verified_records": 15,
+  "language_escalated_records": 85,
+  "excluded_records": 0,
+  "decision_counts": {
+    "ESCALATE_LANGUAGE": 85,
+    "ACCEPT_MODEL_LABEL": 11,
+    "CHANGE_LABEL": 4
+  },
+  "duplicate_example_ids": [],
+  "structural_validation": "PASSED",
+  "note": "AI-assisted, single-reviewer workflow. Escalated language records are not ground truth."
+}
